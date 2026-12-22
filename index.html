@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tea Time, Dwaraka Nagar, Srikakulam | Tea and snacks</title>
+<meta name="description" content="Tea Time in Dwaraka Nagar, Srikakulam: menu, prices, timings and WhatsApp orders.">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tammudu+2:wght@500;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#146b37;--milk:#fff;--chai:#f2b91f;--mint:#eef6ee;--ink:#14211f}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Baloo Tammudu 2',system-ui,sans-serif;color:var(--ink);background:var(--milk);line-height:1.6;font-size:18px}
+nav,section,footer{padding:20px max(20px,calc(50% - 450px))}
+nav{display:flex;flex-wrap:wrap;gap:20px;background:var(--teal)}
+nav a{color:#fff;text-decoration:none}
+nav b{margin-right:auto;color:#fff}
+header{background:var(--teal);color:#fff;padding:60px max(20px,calc(50% - 450px));border-bottom:14px double var(--chai)}
+h1{font-size:clamp(2.6rem,9vw,5.5rem);line-height:1.1;font-weight:800}
+h2{font-size:2rem;color:var(--teal);margin-bottom:12px}
+.btn{display:inline-block;margin-top:20px;background:var(--chai);color:var(--ink);padding:10px 24px;border-radius:6px;font-weight:800;text-decoration:none}
+li{display:flex;justify-content:space-between;gap:12px;border-bottom:2px dotted var(--chai);padding:10px 0}
+ul{list-style:none;padding:0}
+.alt{background:var(--mint)}
+iframe{width:100%;height:280px;border:0;margin-top:12px}
+footer{background:var(--teal);color:#fff}
+img{max-width:100%;border-radius:8px;margin-top:12px}summary{font-weight:800;font-size:1.3rem;cursor:pointer;padding:8px 0}
+</style>
+</head>
+<body>
+<nav><b>Tea Time</b><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit</a></nav>
+<header>
+<h1>Tea Time,<br>Srikakulam.</h1>
+<p>Tea, coffee and snacks, 6 AM to 9 PM.</p>
+<a class="btn" data-wa>Order on WhatsApp</a> <a class="btn" data-call>Call us</a>
+</header>
+<main>
+<section id="menu"><h2>Menu</h2><ul id="list"></ul></section>
+<section id="about" class="alt"><h2>About us</h2><p>A tea shop on Ranga Raju Street for your morning cup and evening snacks.</p><img src="shop.jpg" alt="Tea Time shop front"><img src="inside.jpg" alt="Inside Tea Time, with menu board"><p></p></section>
+<section id="visit"><h2>Visit us</h2><p>6–8 AM: tea, coffee, bun butter<br>8 AM–1 PM: breakfast snacks, sandwiches, rolls<br>1–4 PM: light snacks, tea<br>4–8 PM: pakoda, bajji, samosa, sweets<br>Closes 9 PM</p><p id="addr"></p><iframe id="map" title="Café location map" loading="lazy"></iframe></section>
+</main>
+<footer>Demo website made for a student project. Not an official Tea Time site.</footer>
+<script src="config.js"></script>
+</body>
+</html>

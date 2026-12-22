@@ -1,0 +1,11 @@
+const PHONE = "918776548365";
+const ADDRESS = "3-2-66/2, Ranga Raju St, Dwaraka Nagar, Meher Nager, Srikakulam, Andhra Pradesh 532001";
+const MENU = {"Tea & Beverages": [["Normal Tea", "15"], ["Ginger Tea", "20"], ["Masala Tea", "20"], ["Lemon Tea", "15"], ["Green Tea", "20"], ["Black Tea", "15"], ["Coffee", "20"], ["Filter Coffee", "25"], ["Badam Milk", "30"], ["Boost / Horlicks", "25"]], "Hot Snacks": [["Onion Pakoda", "30"], ["Mirchi Bajji", "20"], ["Punugulu", "30"], ["Mysore Bajji", "30"], ["Samosa", "15"], ["Veg Puff", "20"], ["Egg Puff", "25"], ["Spring Rolls", "40"], ["French Fries", "60"], ["Aloo Bajji", "20"], ["Bread Bajji", "25"], ["Cutlet", "30"], ["Veg Roll", "40"], ["Chicken Roll", "60"], ["Chicken Nuggets", "60"], ["Chicken Pakoda", "70"], ["Gobi 65", "50"], ["Paneer Pakoda", "60"]], "Sandwich & Bakery": [["Veg Sandwich", "40"], ["Cheese Sandwich", "60"], ["Grilled Sandwich", "60"], ["Egg Sandwich", "50"], ["Bread Omelette", "40"], ["Veg Burger", "60"], ["Chicken Burger", "90"], ["Pizza", "80"], ["Garlic Bread", "50"], ["Bun Butter", "25"], ["Bun Jam", "25"], ["Cream Bun", "20"]], "Healthy Snacks": [["Masala Corn", "40"], ["Boiled Sweet Corn", "30"], ["Roasted Chana", "20"], ["Roasted Peanuts", "20"], ["Sprouts Salad", "40"], ["Fruit Salad", "50"], ["Boiled Eggs", "15"], ["Egg Omelette", "30"], ["Peanut Sundal", "30"], ["Vegetable Salad", "40"]], "Sweets & Other Snacks": [["Biscuits", "10"], ["Cookies", "20"], ["Rusk", "15"], ["Cake", "30"], ["Muffins", "40"], ["Donuts", "50"], ["Brownies", "60"], ["Gulab Jamun", "20"], ["Mysore Pak", "25"], ["Jilebi", "30"]]};
+
+document.getElementById("list").innerHTML = Object.entries(MENU).map(([c,items]) =>
+  `<details><summary>${c}</summary><ul>${items.map(([n,p]) => `<li><span>${n}</span><span>₹${p}</span></li>`).join("")}</ul></details>`).join("");
+document.querySelector("details").open = true;
+document.getElementById("addr").textContent = ADDRESS;
+document.getElementById("map").src = "https://www.google.com/maps?output=embed&q=" + encodeURIComponent(ADDRESS);
+document.querySelector("[data-wa]").href = `https://wa.me/${PHONE}?text=` + encodeURIComponent("Hi Tea Time, I want to order:");
+document.querySelector("[data-call]").href = "tel:+" + PHONE;
