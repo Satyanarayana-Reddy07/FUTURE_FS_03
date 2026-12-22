@@ -13,3 +13,8 @@ Meeku nachithe, mee real photos and prices petti live chestha."
 - A shareable link for WhatsApp, Instagram and the Google Business profile.
 - Menu and timings answered without phone calls.
 - Direct orders through WhatsApp.
+## Live demo
+https://satyanarayana-reddy07.github.io/FUTURE_FS_03/
+
+## Screenshot
+<img src="Home.png" width="250"> <img src="Menu.png" width="250"> <img src="Photo.png" width="250"> <img src="Photo-2.png" width="250"> <img src="Address.png" width="250">
